@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Loop Command Center</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <h1>Event Loop Command Center</h1>
+      <p>Interactive simulation of call stack, microtask queue, macrotask queue, and frame ticks.</p>
+    </header>
+
+    <section class="controls">
+      <button id="addSync">Add Sync Task</button>
+      <button id="addMicro">Add Promise Microtask</button>
+      <button id="addMacro">Add setTimeout Task</button>
+      <button id="step">Step Once</button>
+      <button id="auto">Auto Run</button>
+      <button id="reset">Reset</button>
+      <span id="status">Idle</span>
+    </section>
+
+    <section class="layout">
+      <article class="panel">
+        <h2>Call Stack</h2>
+        <div id="stack" class="column"></div>
+      </article>
+      <article class="panel">
+        <h2>Microtask Queue</h2>
+        <div id="micro" class="column"></div>
+      </article>
+      <article class="panel">
+        <h2>Macrotask Queue</h2>
+        <div id="macro" class="column"></div>
+      </article>
+      <article class="panel">
+        <h2>Timeline</h2>
+        <div id="timeline" class="timeline"></div>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
